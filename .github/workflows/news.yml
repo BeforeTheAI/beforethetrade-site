@@ -1,0 +1,34 @@
+name: Refresh news
+# Copies the hourly headlines from joshsfinance.com into this site's pages, so search engines see them too.
+# GitHub's timer can run hours late; visitors still get fresh headlines because news.js loads them live.
+on:
+  schedule:
+    - cron: '41 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/**', '.github/workflows/news.yml']
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: news
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/news.py
+      - name: Publish if something changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A
+          git diff --cached --quiet && exit 0
+          git config user.name "news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh news"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages build request not needed"
