@@ -1,9 +1,8 @@
 name: Refresh news
 # Copies the hourly headlines from joshsfinance.com into this site's pages, so search engines see them too.
-# GitHub's timer can run hours late; visitors still get fresh headlines because news.js loads them live.
+# Started hourly at :27 by the Cloudflare clock (btt-clock; code in joshs-finance-automations/tools/clock).
+# Don't add a schedule here: GitHub's runs hours late and every refresh would start twice.
 on:
-  schedule:
-    - cron: '41 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
