@@ -2,6 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+/* Old article links (long headline-style addresses from the previous site) go to today's news */
+(function(){
+ var slug=location.pathname.replace(/\/+$/,'').split('/').pop();
+ if(!/^\/learn\//.test(location.pathname)&&/^[^.\/]+(-[^.\/-]+){4,}$/.test(slug))location.replace('/news/');
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found | BeforeTheTrade</title>
 <meta name="description" content="That page does not exist.">
