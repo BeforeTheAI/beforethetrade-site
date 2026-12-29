@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-27",
+ "no": 1,
+ "title": "Four stocks sitting right at a decision point",
+ "subject": "4 setups to study before Monday",
+ "preheader": "Palantir, Broadcom, Microsoft and Alphabet are all close to a level. Here’s what confirms each one and what kills it.",
+ "intro": [
+  "Four big stocks finished Thursday within about 3% of a price that matters. That makes them good practice: you can write the whole plan before anything happens.",
+  "It’s also a holiday week. Stocks close Friday, and fewer people are trading. That’s the lesson this week, because breakouts fail more often when nobody is there to push them."
+ ],
+ "tiles": [
+  [
+   "Palantir",
+   "$208.16"
+  ],
+  [
+   "Broadcom",
+   "$398.38"
+  ],
+  [
+   "Microsoft",
+   "$466.63"
+  ],
+  [
+   "Alphabet",
+   "$292.91"
+  ]
+ ],
+ "asof": "Prices are Thursday, December 24 closes. Check your own chart before using any level.",
+ "sections": [
+  {
+   "h": "The setups to study",
+   "kind": "table",
+   "cols": [
+    "Stock",
+    "Setup",
+    "Confirms above",
+    "Wrong below"
+   ],
+   "rows": [
+    [
+     "Palantir (PLTR)",
+     "Breakout to a new 52-week high",
+     "$212.94",
+     "$206.94"
+    ],
+    [
+     "Broadcom (AVGO)",
+     "Uptrend, pressing on resistance",
+     "$401.18",
+     "$396.32"
+    ],
+    [
+     "Microsoft (MSFT)",
+     "Bounce toward its 50-day average",
+     "$466.88",
+     "$462.58"
+    ],
+    [
+     "Alphabet (GOOGL)",
+     "Testing its 50-day average",
+     "$293.52",
+     "$290.90"
+    ]
+   ],
+   "note": "“Confirms” means a daily close above the price, not a quick poke through it. These are study examples, not trades to copy."
+  },
+  {
+   "h": "The skill: check the volume before you believe a breakout",
+   "kind": "text",
+   "p": [
+    "A breakout is price closing above a level it couldn’t beat before. Volume is how many shares changed hands. When a stock breaks out on heavy volume, a lot of buyers agreed on the new price. When it breaks out on light volume, a few buyers did, and it often falls right back.",
+    "A simple test: compare the day’s volume with the stock’s 50-day average. **1.5 times the average or more** is a good sign. Below average is a reason to wait for a second day.",
+    "This week most stocks will trade below their average. A Palantir close above $212.94 on Wednesday would need more proof than the same close in a normal week."
+   ]
+  },
+  {
+   "h": "The full plan on one of them",
+   "kind": "bullets",
+   "items": [
+    "**Setup:** Palantir closes above $212.94, a new 52-week high.",
+    "**Entry on paper:** $213.00.",
+    "**Stop:** $206.50, just under support at $206.94. That’s $6.50 of risk per share.",
+    "**Size:** on a $10,000 practice account, risking 1% is $100. $100 divided by $6.50 is 15 shares.",
+    "**First target:** at least twice the risk, so $13.00 higher, at $226.00.",
+    "**Skip it if:** volume is below average or the close is under $212.94."
+   ]
+  },
+  {
+   "h": "Dates that could move your trade",
+   "kind": "bullets",
+   "items": [
+    "**Wednesday, 2:00 PM ET:** Fed minutes. Price can jump both ways in minutes.",
+    "**Thursday, 8:30 AM ET:** weekly jobless claims, and the last trading day of the year.",
+    "**Friday:** the stock market is closed.",
+    "**Mid-January:** earnings season starts. Look up the next report date for any stock you plan to hold."
+   ]
+  },
+  {
+   "h": "Your 10-minute homework",
+   "kind": "prompt",
+   "p": [
+    "Pick one of the four, mark the two prices on a daily chart, then paste this into Claude or ChatGPT with your own notes filled in."
+   ],
+   "prompt": "I’m practicing on paper with [stock]. My setup is [breakout / bounce]. Entry $[ ], stop $[ ], target $[ ]. My account is $[ ] and I risk 1% per trade.\n\n1. Work out my share count and reward-to-risk ratio. Show the math.\n2. Give me the three strongest reasons this setup could fail.\n3. Ask me one question I haven’t answered in my plan.",
+   "note": "AI can be wrong about today’s price and earnings dates, so take those from your chart and the company’s investor page."
+  }
+ ]
+}
