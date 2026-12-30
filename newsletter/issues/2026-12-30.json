@@ -1,0 +1,166 @@
+{
+ "kind": "midweek",
+ "date": "2026-12-30",
+ "title": "A rising market makes everyone look smart. Check for that.",
+ "subject": "5 recent stock wins, and the check most people skip",
+ "preheader": "How much of a gain was just the market? Plus Visa, Apple and Eli Lilly near key levels.",
+ "intro": [
+  "Here’s a question to ask after any winning trade: did the stock do something special, or did everything go up? Last week’s best stock alerts are a good way to practice, because the whole market was climbing while they were open.",
+  "Today went the other way. The S&P 500 closed down 0.84% after notes from the Fed’s December meeting showed almost all officials saw more rate hikes as appropriate."
+ ],
+ "tiles": [],
+ "asof": "Alerts closed between December 20 and 27, 2026. Stock prices are today’s closes, December 30.",
+ "sections": [
+  {
+   "h": "Last week’s five biggest stock wins",
+   "kind": "wins",
+   "closed": 71,
+   "p": [
+    "Every row has the price and day of the buy alert and the sell alert, so you can find both on a chart."
+   ],
+   "rows": [
+    {
+     "name": "ChargePoint",
+     "pl": 41.65,
+     "entry": "8.69",
+     "exit": "12.30",
+     "opened": "2026-12-17T10:16",
+     "closed": "2026-12-22T14:01"
+    },
+    {
+     "name": "Lucid",
+     "pl": 14.89,
+     "entry": "2.65",
+     "exit": "3.05",
+     "opened": "2026-12-16T15:15",
+     "closed": "2026-12-22T10:00"
+    },
+    {
+     "name": "AMD",
+     "pl": 13.68,
+     "entry": "440.45",
+     "exit": "500.70",
+     "opened": "2026-12-16T09:45",
+     "closed": "2026-12-21T10:00"
+    },
+    {
+     "name": "Palantir",
+     "pl": 12.8,
+     "entry": "181.04",
+     "exit": "204.21",
+     "opened": "2026-12-15T13:00",
+     "closed": "2026-12-22T09:45"
+    },
+    {
+     "name": "Rivian",
+     "pl": 12.59,
+     "entry": "11.91",
+     "exit": "13.41",
+     "opened": "2026-12-16T14:15",
+     "closed": "2026-12-22T11:15"
+    }
+   ]
+  },
+  {
+   "h": "The lesson: subtract the market",
+   "kind": "text",
+   "p": [
+    "We also had an alert on SPY, a fund that follows the S&P 500. It went from $696.20 on December 16 to $727.44 on December 22, a gain of 4.49%. That’s close to the same days as the five above.",
+    "So take Palantir’s 12.80% and subtract 4.49%. About 8 points came on top of the market’s move. Do the same with ChargePoint and you get about 37.",
+    "Traders call this **relative strength**: how a stock does compared with the market. It works on losses too. If the market falls 1% and your stock falls 1%, that may say more about the market than your stock. If it falls 5%, look closer.",
+    "Try it on your last three paper trades. Write the stock’s move, SPY’s move over the same days and the difference."
+   ]
+  },
+  {
+   "h": "Three stocks near a level",
+   "kind": "outlook",
+   "p": [
+    "The white dot is today’s close. For each one, write down what would change your mind on both sides."
+   ],
+   "items": [
+    {
+     "name": "Visa",
+     "price": "$443.11",
+     "support": "$433.01",
+     "down": "$422.94",
+     "resist": "$445.89",
+     "up": "$448.63",
+     "note": "It touched its 52-week high of $448.63 today and fell back."
+    },
+    {
+     "name": "Apple",
+     "price": "$339.98",
+     "support": "$335",
+     "down": "$313.22",
+     "resist": "$341.63",
+     "up": "$345.72",
+     "note": "It closed under Tuesday’s low of $341.63, which is now the first ceiling. $313.22 is its 200-day average."
+    },
+    {
+     "name": "Eli Lilly",
+     "price": "$1,339.25",
+     "support": "$1,338.61",
+     "down": "$1,300",
+     "resist": "$1,366.11",
+     "up": "$1,400",
+     "note": "It closed just above Tuesday’s low of $1,338.61. $1,366.11 is its 50-day average."
+    }
+   ]
+  },
+  {
+   "h": "Dates that could move these three",
+   "kind": "catalysts",
+   "items": [
+    {
+     "date": "2027-01-08",
+     "time": "8:30 AM",
+     "what": "December jobs report",
+     "why": "Forecast is 67,000 new jobs, after a loss of 6,000. It can move all three at the open."
+    },
+    {
+     "date": "2027-01-11",
+     "what": "J.P. Morgan Healthcare Conference starts",
+     "why": "Runs through January 14. Drug company news often lands that week, so it matters for Lilly’s group."
+    },
+    {
+     "date": "2027-01-13",
+     "time": "8:30 AM",
+     "what": "December inflation (CPI)",
+     "why": "The last reading was 3.7% from a year earlier. It shapes what the Fed does with rates."
+    },
+    {
+     "date": "2027-01-27",
+     "time": "2:00 PM",
+     "what": "Fed rate decision",
+     "why": "Rates touch the whole market, including how much people spend on cards like Visa’s."
+    },
+    {
+     "date": "2027-01-28",
+     "what": "Apple earnings expected",
+     "why": "Expected after the close. Apple hasn’t confirmed the day."
+    }
+   ],
+   "note": "Stocks trade Thursday, then close Friday, January 1."
+  },
+  {
+   "h": "Watch this next",
+   "kind": "videos",
+   "items": [
+    {
+     "id": "fHqBHi_EJd8",
+     "title": "Stock Market Prediction 2027: Can the S&P 500 Hold 7,427?",
+     "why": "Recorded before today’s drop. The S&P 500 is now at 7,331.44, so watch for what the video says would go wrong."
+    }
+   ]
+  },
+  {
+   "h": "Bring one trade and compare notes",
+   "kind": "skool",
+   "p": [
+    "Checking a trade against the market is easier when you’ve seen it done. The free BeforeTheTrade Skool has 28 video case studies and the first two Trader Playbook modules.",
+    "Your small task: post one paper trade with three numbers (the stock’s move, SPY’s move and the difference) and ask what others see."
+   ],
+   "button": "Join the free Skool"
+  }
+ ]
+}
