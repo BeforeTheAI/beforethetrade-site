@@ -73,3 +73,4 @@ footer{border-top:1px solid var(--e);padding:34px 0 60px;color:var(--m);font-siz
 .doc .news{padding:0}
 .scroll{overflow-x:auto;margin:16px 0}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--e);vertical-align:top}thead th{color:var(--m);font-size:15px}
 @media(max-width:560px){.doc th,.doc td{padding:10px 6px;font-size:14px}}
+.doc figure{margin:24px 0}.doc figure img{width:100%;border:1px solid var(--e);border-radius:12px}.doc figcaption{color:var(--m);font-size:15px;margin-top:10px}
